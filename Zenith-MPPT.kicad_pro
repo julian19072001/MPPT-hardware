@@ -263,7 +263,32 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_not_driven|863600|901700|a1297a3b-dc50-4ad0-837a-00adfd9b65b5|00000000-0000-0000-0000-000000000000|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1168400|1358900|e1ea9a53-c40b-4364-903b-ddc7d7900c9d|00000000-0000-0000-0000-000000000000|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1168400|622300|3ae4afdc-a9c5-4f65-b059-4e140d6fe202|00000000-0000-0000-0000-000000000000|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1206500|368300|8373a516-7027-4ada-a587-d61b1d3c235f|00000000-0000-0000-0000-000000000000|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1473200|1003300|ebada5a4-d002-40fc-bc3f-9d47ec8d1e81|00000000-0000-0000-0000-000000000000|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|355600|1663700|cef90f84-2856-4bc2-ad44-79d1a5d68e1d|00000000-0000-0000-0000-000000000000|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb/7d77b946-439c-4126-8cf1-a5fe91fcd74c|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -662,13 +687,22 @@
       {
         "filename": "Zenith-MPPT.kicad_sch",
         "name": "Zenith-MPPT",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "dfe50a3a-848a-4814-a3a2-9f8937d9b8bb"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-28,C1-58,D1-6,J1,L1,Q1-2,R1-21,U1-4",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "dfe50a3a-848a-4814-a3a2-9f8937d9b8bb",
+      "Zenith-MPPT"
+    ],
+    [
+      "7d77b946-439c-4126-8cf1-a5fe91fcd74c",
+      "Boost converter"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

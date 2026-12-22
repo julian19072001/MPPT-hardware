@@ -2,9 +2,125 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid dfe50a3a-848a-4814-a3a2-9f8937d9b8bb)
+	(uuid "dfe50a3a-848a-4814-a3a2-9f8937d9b8bb")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 53.34 64.77)
+		(size 36.83 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7d77b946-439c-4126-8cf1-a5fe91fcd74c")
+		(property "Sheetname" "Boost converter"
+			(at 53.34 64.0584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 53.34 126.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PLLIN" input
+			(at 90.17 82.55 0)
+			(uuid "b67e1863-b6a6-4f5e-bf15-13e2338f55e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Run" input
+			(at 90.17 85.09 0)
+			(uuid "7bf87739-5fcb-4f20-a1f0-79e9c0471576")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VPanel" input
+			(at 53.34 72.39 180)
+			(uuid "c51888f4-a943-456b-b091-83a093afec3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vset" input
+			(at 90.17 87.63 0)
+			(uuid "320b5f0e-ff93-492c-ab2c-1f531363f51d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Iout" output
+			(at 90.17 92.71 0)
+			(uuid "d93e05f7-4b66-4483-98b7-0991a14d49c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IPanel" output
+			(at 90.17 93.98 0)
+			(uuid "bc749bb0-32c8-4afa-bc00-9eec272ce778")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vout" output
+			(at 90.17 96.52 0)
+			(uuid "e4ea8000-4602-4bf4-9617-b0b5daf13896")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Zenith-MPPT"
+				(path "/dfe50a3a-848a-4814-a3a2-9f8937d9b8bb"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
