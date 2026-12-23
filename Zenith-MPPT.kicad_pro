@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -564,7 +564,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -690,7 +690,7 @@
         "uuid": "dfe50a3a-848a-4814-a3a2-9f8937d9b8bb"
       }
     ],
-    "used_designators": "#PWR1-28,C1-58,D1-6,J1,L1,Q1-2,R1-21,U1-4",
+    "used_designators": "#PWR1-35,C1-58,D1-6,J1,L1,Q1-2,R1-22,U1-5",
     "variants": []
   },
   "sheets": [
